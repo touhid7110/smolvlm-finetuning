@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\touhi\\\\OneDrive\\\\Documents\\\\python_programs\\\\visual_model_finetuning\" -Recurse -File)",
+      "Bash(Select-Object FullName)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\touhi\\\\OneDrive\\\\Documents\\\\python_programs\\\\visual_model_finetuning\" -Recurse -File | Select-Object FullName | ForEach-Object { $_.FullName })",
+      "Bash(.venv/Scripts/pip list *)",
+      "Bash(openspec new *)",
+      "Bash(openspec status *)",
+      "Bash(openspec instructions *)",
+      "Bash(.venv/Scripts/python -c \"import transformers; print\\(transformers.__version__\\)\")",
+      "Bash(.venv/Scripts/python -c \"import transformers; attrs = [a for a in dir\\(transformers\\) if 'Vision' in a or 'Idefics' in a or 'Seq2Seq' in a]; print\\('\\\\n'.join\\(sorted\\(attrs\\)\\)\\)\")",
+      "Bash(.venv/Scripts/python -c \"import transformers; autos = [a for a in dir\\(transformers\\) if a.startswith\\('Auto'\\)]; print\\('\\\\n'.join\\(sorted\\(autos\\)\\)\\)\")",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(.venv/Scripts/python -c ' *)",
+      "Bash(.venv/Scripts/python -)",
+      "Bash(.venv/Scripts/python _write_guide.py)"
+    ]
+  }
+}
